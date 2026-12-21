@@ -27,6 +27,7 @@ Tools for creating and editing video, audio, and graphics, and for planning, aut
 - [Soundstripe](https://www.soundstripe.com) - Subscription-based royalty-free music.
 - [Anchor](https://creators.spotify.com) - Podcast creation & hosting platform.
 - [Auphonic](https://auphonic.com) - Automatic audio leveling & enhancement.
+- [Producer MCP](https://github.com/AceDataCloud/ProducerMCP) - Separates a track into vocals and accompaniment through a metered audio API.
 
 ## Graphics & Design
 
