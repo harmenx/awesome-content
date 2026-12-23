@@ -19,6 +19,7 @@ Tools for creating and editing video, audio, and graphics, and for planning, aut
 - [Final Cut Pro](https://www.apple.com/final-cut-pro) - Mac-based professional video editor.
 - [Runway](https://runway.com) - AI-powered video editing and effects.
 - [Descript](https://www.descript.com) - Audio & video editor with AI transcription.
+- [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) - Video editor for coding agents that trims source clips, adds captions, and renders MP4 files.
 
 ## Audio & Music
 
