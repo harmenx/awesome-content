@@ -35,6 +35,7 @@ Tools for creating and editing video, audio, and graphics, and for planning, aut
 - [Envato Elements](https://elements.envato.com) - Stock photos, templates, and creative assets.
 - [Adobe Creative Cloud](https://www.adobe.com/creativecloud.html) - Photoshop, Illustrator, and more.
 - [Placeit](https://placeit.net) - Mockups, logos, and social media templates.
+- [PixelArtHive](https://pixelarthive.com/) - Free browser-based image-to-pixel-art converter and pixel art upscaler with local processing.
 
 ## Content Planning & Social Media
 
