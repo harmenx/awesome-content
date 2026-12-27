@@ -43,6 +43,7 @@ Tools for creating and editing video, audio, and graphics, and for planning, aut
 - [Later](https://later.com) - Instagram and TikTok scheduling tool.
 - [Trello](https://trello.com) - Plan content calendars and workflows.
 - [Airtable](https://www.airtable.com) - Database & content planning for teams.
+- [Sofia](https://www.sofia-post.com/en) - Turn photos into draft captions and schedule posts across social networks.
 
 ## Monetization & Membership
 
